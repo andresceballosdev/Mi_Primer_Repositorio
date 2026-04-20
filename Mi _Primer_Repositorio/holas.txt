@@ -1,6 +1,3 @@
-<<<<<<< HEAD
 hola, soy andres y mi apellido es ceballos
  
  
-=======
->>>>>>> parent of 37e273c (Segudo commit)
