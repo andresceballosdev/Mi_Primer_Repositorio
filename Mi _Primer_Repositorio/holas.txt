@@ -1,5 +1,3 @@
 hola, soy andres y mi apellido es ceballos
- 
-Esto es mas complicado de lo que esperaba, sufri al intentar hacer el commit y aun no lo logro 
 
-SIGO INTENTANDO
+Revert conseguio... creo.
