@@ -1,5 +1,5 @@
 hola, soy andres y mi apellido es ceballos
+ 
+Esto es mas complicado de lo que esperaba, sufri al intentar hacer el commit y aun no lo logro 
 
-Aye es la mejor 
-
-Estoy probando hacer un mmerge a master
+SIGO INTENTANDO
